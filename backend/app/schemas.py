@@ -2,7 +2,6 @@ import datetime as dt
 
 from pydantic import BaseModel, Field
 
-
 # --- Auth ---
 class LoginRequest(BaseModel):
     username: str

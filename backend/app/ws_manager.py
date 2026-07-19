@@ -6,7 +6,6 @@ from fastapi import WebSocket
 
 logger = logging.getLogger("pulseboard.ws")
 
-
 class ConnectionManager:
     """Tracks live WebSocket clients and broadcasts JSON payloads to all of them."""
 

@@ -5,7 +5,6 @@ from sqlalchemy import Boolean, Column, DateTime, Float, Integer, String
 
 from app.database import Base
 
-
 def _uuid() -> str:
     return uuid.uuid4().hex
 
